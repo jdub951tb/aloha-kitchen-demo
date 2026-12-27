@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aloha Kitchen Waikiki — Soufflé Pancakes & Island Breakfast</title>
+<meta name="description" content="Aloha Kitchen, 432 Ena Rd, Honolulu, HI 96815. Soufflé pancakes, eggs Benedict, loco moco. Breakfast Tue–Sun 7:00 AM–1:00 PM, closed Monday. Call (808) 943-6105.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Aloha Kitchen","address":{"@type":"PostalAddress","streetAddress":"432 Ena Rd","addressLocality":"Honolulu","addressRegion":"HI","postalCode":"96815","addressCountry":"US"},"telephone":"+1-808-943-6105","servesCuisine":["Hawaiian","Breakfast"],"openingHours":"Tu-Su 07:00-13:00"}</script>
+<style>body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#F6F0D8;color:#111;line-height:1.5}header{background:#B8D8E6;padding:28px 20px;text-align:center}h1{font-size:42px;margin:8px 0}.btn{display:inline-block;background:#111;color:#fff;padding:12px 18px;border-radius:999px;text-decoration:none;margin:6px}section{max-width:900px;margin:auto;padding:24px 20px 90px}.card{background:#fff;border-radius:16px;padding:18px;margin:12px 0}img{max-width:100%;height:auto;border-radius:16px;display:block}.sticky{position:fixed;left:0;right:0;bottom:0;background:#111;text-align:center;padding:12px}.sticky a{color:#fff;margin:0 14px;font-weight:700;text-decoration:none}button{padding:8px 12px;border-radius:999px;border:1px solid #111;background:#fff;cursor:pointer}button[aria-pressed="true"]{background:#111;color:#fff}</style></head>
+<body>
+<header>
+<div role="group" aria-label="Language">
+<button data-lang="en" aria-pressed="true" onclick="setLang('en')">EN</button>
+<button data-lang="ja" aria-pressed="false" onclick="setLang('ja')">日本語</button>
+<button data-lang="zh" aria-pressed="false" onclick="setLang('zh')">中文</button>
+<button data-lang="ko" aria-pressed="false" onclick="setLang('ko')">한국어</button></div>
+<h1>Aloha Kitchen</h1><p id="tag">Good mornings begin with aloha.</p>
+<p>432 Ena Rd, Honolulu, HI 96815<br><span id="hours">Breakfast Tue–Sun 7:00 AM–1:00 PM · Closed Monday</span><br><a href="tel:+18089436105">(808) 943-6105</a></p>
+<a class="btn" href="tel:+18089436105" id="call">Call</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Aloha+Kitchen+432+Ena+Rd+Honolulu+HI+96815" id="dir">Directions</a><a class="btn" href="#menu" id="menubtn">Menu</a>
+</header>
+<section>
+<img src="souffle-pancake.jpg" alt="Soufflé pancake at Aloha Kitchen" width="880" height="1108">
+<h2 id="menu">Menu highlights</h2>
+<!-- ================= EDIT PRICES HERE =================
+To change a price, edit ONLY the number in data-price="..." below.
+Example: data-price="18" shows $18. Do not edit anything else.
+価格変更は data-price="..." の数字だけを変更してください。
+===================================================== -->
+<div class="card" id="priced-menu">
+<div>Fruit Soufflé Pancake — <span data-price="21">$21</span></div>
+<div>Signature Soufflé Pancake — <span data-price="20">$20</span></div>
+<div>Very Berry Soufflé Pancake — <span data-price="24">$24</span></div>
+<div>Flavor of the Month Soufflé — <span data-price="20.50">$20.50</span></div>
+<div>Strawberry Matcha Soufflé — <span data-price="22">$22</span></div>
+<div>Greeny Omelette — <span data-price="19">$19</span></div>
+</div>
+<script>document.querySelectorAll('[data-price]').forEach(e=>e.textContent='$'+e.dataset.price);</script>
+<div class="card">Eggs Benedict · Loco Moco · French Toast · Lobster Benedict</div>
+<h2 id="reviews">Guests say</h2>
+<div class="card" id="reviewtext">“Fluffy and not too sweet.”<br>“Breakfast was worth waiting in line for.”</div>
+<h2 id="postcard">World postcard wall</h2>
+<div class="card" id="post">Visited from far away? Leave a postcard note with your hometown. Notes are reviewed before posting (pre-moderation, 18+ consent, no personal data).</div>
+<footer style="text-align:center;padding:24px 0 8px"><strong>Aloha Kitchen</strong><br>432 Ena Rd, Honolulu, HI 96815 · <a href="tel:+18089436105">(808) 943-6105</a></footer>
+</section>
+<nav class="sticky"><a href="tel:+18089436105" id="call2">Call</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Aloha+Kitchen+432+Ena+Rd+Honolulu+HI+96815" id="dir2">Directions</a><a href="#menu" id="menu2">Menu</a></nav>
+<script>
+const T={
+en:{tag:"Good mornings begin with aloha.",hours:"Breakfast Tue–Sun 7:00 AM–1:00 PM · Closed Monday",call:"Call",dir:"Directions",menubtn:"Menu",call2:"Call",dir2:"Directions",menu2:"Menu",menu:"Menu highlights",reviews:"Guests say",postcard:"World postcard wall",post:"Visited from far away? Leave a postcard note with your hometown. Notes are reviewed before posting (pre-moderation, 18+ consent, no personal data)."},
+ja:{tag:"アロハで始まる、良い朝を。",hours:"朝食 火〜日 7:00〜13:00 · 月曜定休",call:"電話",dir:"道順",menubtn:"メニュー",call2:"電話",dir2:"道順",menu2:"メニュー",menu:"メニュー",reviews:"お客様の声",postcard:"世界ポストカード",post:"遠くから来ましたか？故郷を添えてポストカードを残してください。投稿前に審査します（18歳以上、個人情報なし）。"},
+zh:{tag:"美好的早晨，從 Aloha 開始。",hours:"早餐 週二至週日 7:00–13:00 · 週一休息",call:"致電",dir:"路線",menubtn:"菜單",call2:"致電",dir2:"路線",menu2:"菜單",menu:"菜單精選",reviews:"客人評價",postcard:"世界明信片牆",post:"從遠方來訪？留下您的家鄉明信片。留言會先審核（18歲以上同意，不含個人資料）。"},
+ko:{tag:"좋은 아침은 알로하로 시작됩니다.",hours:"아침식사 화–일 7:00–13:00 · 월요일 휴무",call:"전화",dir:"길찾기",menubtn:"메뉴",call2:"전화",dir2:"길찾기",menu2:"메뉴",menu:"메뉴 하이라이트",reviews:"손님 후기",postcard:"세계 엽서 벽",post:"멀리서 오셨나요? 고향을 적어 엽서를 남겨 주세요. 게시 전 검토합니다(18세 이상 동의, 개인정보 없음)."}};
+function setLang(l){document.documentElement.lang=l;for(const k in T[l]){const e=document.getElementById(k);if(e)e.textContent=T[l][k]}document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===l)))}
+</script>
+</body></html>
